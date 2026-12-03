@@ -1,0 +1,5 @@
+module SystemIconv [system] {
+    header "StrictIconv.h"
+    link "iconv"
+    export *
+}
